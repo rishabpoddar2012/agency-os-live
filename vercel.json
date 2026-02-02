@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/content/sales_page_v1.html" }
+  ]
+}
